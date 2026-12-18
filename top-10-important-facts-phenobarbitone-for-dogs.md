@@ -173,15 +173,3 @@ recommended check-ups. Visit [Cessna Pet
 Store](https://www.cessnapetstore.in/) to review its pet-care
 categories, and contact your veterinarian for advice about your dog's
 specific treatment.
-
-## Veterinary References
-
-This article is for general education. For further veterinary reading,
-consult:
-
--   [MSD Veterinary Manual -- Anticonvulsants for Treatment of
-    Animals](https://www.msdvetmanual.com/pharmacology/systemic-pharmacotherapeutics-of-the-nervous-system/anticonvulsants-for-treatment-of-animals)
--   [VCA Animal Hospitals --
-    Phenobarbital](https://vcahospitals.com/know-your-pet/phenobarbital)
--   [Merck Veterinary Manual -- Epilepsy in Small
-    Animals](https://www.merckvetmanual.com/nervous-system/epilepsy-in-small-animals/epilepsy-in-small-animals)
